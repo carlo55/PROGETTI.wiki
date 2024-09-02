@@ -1,8 +1,8 @@
-avremmo necessità di gestire le telefonate che i nostri tecnici ricevono per assistenza tecnica ai macchinari, post vendita / installazione / manutenzione.
+* RICHIESTE ASSISTENZA VIA TELEFONO (cellulare o numero aziendale)
+* assistenza via whatsapp
+   `non gestibile`
 
- 
 
-attualmente ricevono chiamate a mezzo cellulare su numero aziendale e forniscono assistenza a mezzo whatsapp.
 
 whatapp aiuta molto in quanto permette l’invio di video e foto per un pronto riscontro da parte del nostro tecnico. al momento tali assistenze non vengono ben tracciate e rendicontate.
 

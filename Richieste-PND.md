@@ -29,5 +29,8 @@ mi faccia sapere se c’è possibilità di questa implementazione nel portale e 
 Sono disponibile ad un colloquio telefonico insieme alla dott.ssa Melania Di Prisco, per maggiori dettagli in merito alla richiesta.
 
 in attesa di gentile riscontro,
-
+----------------------------------------------
+# PROPOSTA
+* utilizzare whatsapp business sul quale il cliente trova il link alla pagina di portale per la creazione del ticket:
+ - 
  

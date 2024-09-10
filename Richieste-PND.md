@@ -40,5 +40,6 @@ Il tecnico apre il ticket e genera un nuovo intervento inserendo:
 - Plant 
 - Nome e email del tecnico di riferimento
 - Customer request
+
 Viene generato un link alla pagina dell'intervento tecnico che deve essere inviata al Cliente tramite e-mail o sms
 

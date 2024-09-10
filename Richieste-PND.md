@@ -33,4 +33,8 @@ Questa pagina permette l'inserimento libero di un ticket da parte di qualsiasi u
 - Numero di telefono
 - Descrizione della richiesta
 - Data della richiesta
-
+### Ricezione / aggiornamento
+All'inserimento di un nuovo  ticket viene notificato tramite e-mail al tecnico addetto all'assistenza la richiesta.
+Il tecnico apre il ticket e genera un nuovo intervento inserendo:
+- Codice Cliente 
+- 

@@ -4,7 +4,7 @@
 
 
 
-whatapp aiuta molto in quanto permette l’invio di video e foto per un pronto riscontro da parte del nostro tecnico. al momento tali assistenze non vengono ben tracciate e rendicontate.
+whatsapp aiuta molto in quanto permette l’invio di video e foto per un pronto riscontro da parte del nostro tecnico. al momento tali assistenze non vengono ben tracciate e rendicontate.
 
  
 
@@ -26,12 +26,4 @@ a fine assistenza vorremmo che fosse rilasciato una sorta di report che sintetiz
 
 
 ----------------------------------------------
-# PROPOSTA
-* utilizzare whatsapp business sul quale il cliente trova il link alla pagina di portale per la creazione del ticket:
-1. a seguito di un nuovo ticket viene inviata una mail di notifica all'assistenza
-2. il tecnico attiva l'intervento di assistenza:
-> seleziona il codice cliente e il contatto -->
-> > viene creato un link che può essere comunicato al Cliente (via mail o sms)
-3. Il Cliente attiva il link 
-
- 
+![image](https://github.com/user-attachments/assets/5a936fcd-a6b7-42d7-b3cf-12d287ef9cc6)

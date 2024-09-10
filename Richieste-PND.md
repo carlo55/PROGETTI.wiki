@@ -23,7 +23,7 @@ a fine assistenza vorremmo che fosse rilasciato una sorta di report che sintetiz
 
 
  
-
-
-----------------------------------------------
-![image](https://github.com/user-attachments/assets/5a936fcd-a6b7-42d7-b3cf-12d287ef9cc6)
+# PROPOSTA
+## GESTIONE TICKET
+Una pagina di inserimento ticket è linkabile da portale istituzionale o altro (esempio whatsapp Business)
+Questa pagina permette l'inserimento libero di un ticket da parte di qualsiasi utente di rete:

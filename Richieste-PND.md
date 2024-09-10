@@ -20,17 +20,18 @@ le nostre macchine sono per lo più meccaniche, pertanto non è possibile un’a
 
 a fine assistenza vorremmo che fosse rilasciato una sorta di report che sintetizzi nome cliente, giorno, descrizione intervento, orari e nome tecnico, similmente al report già generato a fine intervento in presenza.
 
- 
 
-mi faccia sapere se c’è possibilità di questa implementazione nel portale e il tempo di realizzazione.
 
  
 
-Sono disponibile ad un colloquio telefonico insieme alla dott.ssa Melania Di Prisco, per maggiori dettagli in merito alla richiesta.
 
-in attesa di gentile riscontro,
 ----------------------------------------------
 # PROPOSTA
 * utilizzare whatsapp business sul quale il cliente trova il link alla pagina di portale per la creazione del ticket:
- - 
+1. a seguito di un nuovo ticket viene inviata una mail di notifica all'assistenza
+2. il tecnico attiva l'intervento di assistenza:
+> seleziona il codice cliente e il contatto -->
+> > viene creato un link che può essere comunicato al Cliente (via mail o sms)
+3. Il Cliente attiva il link 
+
  

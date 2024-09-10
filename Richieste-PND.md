@@ -27,3 +27,9 @@ a fine assistenza vorremmo che fosse rilasciato una sorta di report che sintetiz
 ## GESTIONE TICKET
 Una pagina di inserimento ticket è linkabile da portale istituzionale o altro (esempio whatsapp Business)
 Questa pagina permette l'inserimento libero di un ticket da parte di qualsiasi utente di rete:
+- Rag.Soc. Cliente (inserimento libero, non rilevabile da elenco)
+- Nome del tecnico referente
+- Numero di telefono
+- Descrizione della richiesta
+- Data della richiesta
+

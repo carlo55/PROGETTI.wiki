@@ -17,8 +17,7 @@ Il tecnico apre il ticket e genera un **nuovo intervento** inserendo i dati di t
 - Customer request
 ### Teleassistenza in CHAT
 Tramite apposito comando viene aperta la pagina CHAT, di cui viene fornito un link da condividere con il Cliente 
-(la condivisione può essere fatta con l'invio automatico di una mail o mediante un messaggio inviato manualmente tramite whatsapp o altro)
-
-
-Viene generato un link alla pagina dell'intervento tecnico che deve essere inviata al Cliente tramite e-mail o sms
+(la condivisione può essere fatta con l'invio automatico di una mail o mediante un messaggio inviato manualmente tramite WhatsApp o altro)
+La chat permette di scambiate messaggi, immagini e video in tempo reale tra Tecnico e cliente).
+Nb: Il video deve essere registrato e allegato alla chat, 
 

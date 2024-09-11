@@ -11,13 +11,22 @@ Questa pagina permette l'inserimento libero di un ticket da parte di qualsiasi u
 ### Presa in carico
 All'inserimento di un nuovo  ticket viene notificato tramite e-mail al tecnico addetto all'assistenza la richiesta.
 Il tecnico apre il ticket e genera un **nuovo intervento** inserendo i dati di testata come da intervento esterno, in particolare:
+- Tipo Intervento: Teleassistenza
 - Customer 
 - Plant 
 - Nome e email del tecnico di riferimento
 - Customer request
+Dopo la conferma (tasto Procedi) L'intervento viene inviato sullo smartphone del tecnico.
+
 ### Teleassistenza in CHAT
-Tramite apposito comando viene aperta la pagina CHAT, di cui viene fornito un link da condividere con il Cliente 
-(la condivisione può essere fatta con l'invio automatico di una mail o mediante un messaggio inviato manualmente tramite WhatsApp o altro)
-La chat permette di scambiate messaggi, immagini e video in tempo reale tra Tecnico e cliente).
-Nb: Il video deve essere registrato e allegato alla chat, 
+Tramite una videochiamata di WhatsApp, il tecnico presta assistenza al Cliente:
+la videochiamata può essere registrata con la funzione presente su dispositivi Android "Registrazione Schermo"
+
+### Completamento intervento.
+L'intervento può essere aggiornato da smartphone con la stessa modalità degli interventi esterni:
+Vengono inserite le ore di lavoro, la macchina o impianto su cui si è lavorato, e aggiunto un report di tipo "TELEASSISTENZA"
+sul quale sarà caricata la registrazione della videochiamata.
+L'intervento dovrà essere chiuso e seguirà l'iter solito (invio del rapporto tecnico al Cliente)
+
+
 
